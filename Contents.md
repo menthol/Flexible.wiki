@@ -1,4 +1,4 @@
-Larasearch
+Flexible
 ==========
 
 1. Indexing documents

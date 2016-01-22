@@ -1,4 +1,4 @@
-Larasearch unlocks its functionality through PHP Traits. There are three Traits that you can include in your models:
+Flexible unlocks its functionality through PHP Traits. There are three Traits that you can include in your models:
 
 **Searchable**
 

@@ -3,23 +3,23 @@ Just include the SearchableTrait to enable indexing of the Husband model:
 ```PHP
 class Husband extends Eloquent {
 
-    use Iverberk\Larasearch\Traits\SearchableTrait;
+    use Menthol\Flexible\Traits\SearchableTrait;
 
     ....
 ```
-To index this model Larasearch needs to know what the paths are to the related models. A path is a dot seperated string of relation methods that are defined on the Eloquent models. It also needs to know the 'inverse' of this path to determine which Searchable model records should be reindexed when a change is made to one of its related models. To this end Larasearch exposes an Artisan 'paths' command. This command will generate the paths for you and optionaly write them to your local larasearch package config. **The paths command needs to be rerun when a change is made to the model relationships.** Also, the relationships need to be implemented properly with the relations defined in both directions.
+To index this model Flexible needs to know what the paths are to the related models. A path is a dot seperated string of relation methods that are defined on the Eloquent models. It also needs to know the 'inverse' of this path to determine which Searchable model records should be reindexed when a change is made to one of its related models. To this end Flexible exposes an Artisan 'paths' command. This command will generate the paths for you and optionaly write them to your local flexible package config. **The paths command needs to be rerun when a change is made to the model relationships.** Also, the relationships need to be implemented properly with the relations defined in both directions.
 
 Run the following Artisan command to generate the paths for the model:
 
-```php artisan larasearch:paths Husband```
+```php artisan flexible:paths Husband```
 
 To generate paths for relations you should add the ```--relations``` flag. Use the ```--dir=app/models``` option (or other path) to lookup all Models having a SearchableTrait.
 
 Run the following Artisan command to index the model:
 
-```php artisan larasearch:reindex Husband```
+```php artisan flexible:reindex Husband```
 
-To automatically add all related models to the indexed documents you can use the ```--relations``` flag. The ```--dir=``` parameter may also help. By default Larasearch will use the database table as index name and the model name as type.
+To automatically add all related models to the indexed documents you can use the ```--relations``` flag. The ```--dir=``` parameter may also help. By default Flexible will use the database table as index name and the model name as type.
 There are some more options on the commands to you can inspect by reading the ```--help``` output.
 
 **TransformableTrait**
@@ -28,7 +28,7 @@ Include the TransformableTrait to get more control over the indexing proces:
 ```PHP
 class Husband extends Eloquent {
 
-    use Iverberk\Larasearch\Traits\TransformableTrait;
+    use Menthol\Flexible\Traits\TransformableTrait;
 
     ....
 ```

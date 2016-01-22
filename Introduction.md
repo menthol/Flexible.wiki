@@ -1,4 +1,4 @@
-Larasearch is a Laravel package that aims to seamlessly integrate Elasticsearch functionality with the Eloquent ORM.
+Flexible is a Laravel package that aims to seamlessly integrate Elasticsearch functionality with the Eloquent ORM.
 
 Features
 --------
@@ -12,12 +12,12 @@ Features
 Installation
 ------------
 
-Add Larasearch to your composer.json file:
+Add Flexible to your composer.json file:
 
-```composer require iverberk/larasearch```
+```composer require menthol/flexible```
 
 Add the service provider to your Laravel application config:
 
 ```PHP
-'Iverberk\Larasearch\LarasearchServiceProvider'
+'Menthol\Flexible\FlexibleServiceProvider'
 ```

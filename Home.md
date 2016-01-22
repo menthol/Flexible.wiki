@@ -1,1 +1,1 @@
-Welcome to the larasearch wiki!
+Welcome to the Flexible wiki!
